@@ -5,8 +5,8 @@
 
   Recipe: 1 stick and 1 flint for 1 "Flint Knife"
   
-  ```yaml
-  # CheckItem Example Menu
+```yaml
+# CheckItem Example Menu
 # More info about the expansion: https://helpch.at/placeholders#checkitem
 # Manual Download: https://api.extendedclip.com/expansions/checkitem/
 # Built on v2.0.2
@@ -108,7 +108,7 @@ items:
     - '[placeholder] %checkitem_remove_mat:stick,amt:1% %checkitem_remove_mat:flint,amt:1%' #Removes 1 stick and 1 flint
     - '[placeholder] %checkitem_give_mat:wooden_sword,amt:1,nameequals:&8Flint Knife%' #Gives the user 1 wooden sword with the name Flint Knife
     - '[message] &fYou crafted &61 &8Flint Knife'
-  ```
+```
   
 </details>
 
@@ -117,7 +117,7 @@ items:
 
   Uses the Math expansion for calculations and uses arguments for item information. Example usage: `/sellshop stick 12.34`
   
-  ```yaml
+```yaml
 # CheckItem Example Menu
 # More info about the expansion: https://helpch.at/placeholders#checkitem
 # Manual Download: https://api.extendedclip.com/expansions/checkitem/
@@ -313,6 +313,6 @@ items:
     - '[message] &b&lSHOP &a»&7 You sold &a64 &7of &e{item} &7for &a$%math_2:_64*{price}%'
     - '[placeholder] %checkitem_remove_mat:{item},amt:64%'
     - '[close]'
-  ```
+```
   
 </details>
