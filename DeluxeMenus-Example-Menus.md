@@ -329,7 +329,7 @@ items:
 # CheckItem Example Menu
 # More info about the expansion: https://helpch.at/placeholders#checkitem
 # Manual Download: https://api.extendedclip.com/expansions/checkitem/
-# Built on v2.6.6
+# Built on v2.6.7
 #
 # This example also uses the Math expansion to calculate prices
 # and the Nested expansion for nested placeholder parsing
