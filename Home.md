@@ -1,0 +1,1 @@
+[DeluxeMenus Examples](https://github.com/PlaceholderAPI/CheckItem-Expansion/wiki/DeluxeMenus-Example-Menus)
