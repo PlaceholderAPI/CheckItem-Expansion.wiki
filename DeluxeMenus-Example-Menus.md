@@ -322,7 +322,7 @@ items:
 <details>
   <summary>Sell Menu (Using meta)</summary>
 
-  Uses the Math expansion for calculations, nested for nested placeholders, and deluxemenus meta for item information. 
+  Uses the Math expansion for calculations, Utils for nested placeholders, and Deluxemenus meta for item information. 
   Contains a test item for examples of how to set/clear the meta.
   
 ```yaml
@@ -332,7 +332,7 @@ items:
 # Built on v2.6.7
 #
 # This example also uses the Math expansion to calculate prices
-# and the Nested expansion for nested placeholder parsing
+# and the Utils expansion for nested placeholder parsing
 #
 menu_title: '&lCheckItem Sell Shop'
 size: 45
@@ -364,7 +364,7 @@ items:
     - "&f&l » &6&lSell all &f&l«"
     - "&n"
     - "&7● Quantity: &6%checkitem_amount_mat:{deluxemenus_meta_dmshop-item_STRING_}%"
-    - "&7● Value: &6$%nested_math_2:_{checkitem_amount_mat:{deluxemenus_meta_dmshop-item_STRING_}}*{deluxemenus_meta_dmshop-price_DOUBLE_0}%"
+    - "&7● Value: &6$%utils_math_2:_{checkitem_amount_mat:{deluxemenus_meta_dmshop-item_STRING_}}*{deluxemenus_meta_dmshop-price_DOUBLE_0}%"
     - "&n"
     view_requirement:
       requirements:
@@ -381,7 +381,7 @@ items:
        deny_commands:
         - '[message] &b&lSHOP &a»&7 You don''t have enough items to sell.'
     click_commands:
-    - '[givemoney] %nested_math_2:_{checkitem_amount_mat:{deluxemenus_meta_dmshop-item_STRING_}}*{deluxemenus_meta_dmshop-price_DOUBLE_0.00}%'
+    - '[givemoney] %utils_math_2:_{checkitem_amount_mat:{deluxemenus_meta_dmshop-item_STRING_}}*{deluxemenus_meta_dmshop-price_DOUBLE_0.00}%'
     - '[message] &b&lSHOP &a»&7 You sold &a%checkitem_amount_mat:{deluxemenus_meta_dmshop-item_STRING_}% &7of &e%deluxemenus_meta_dmshop-item_STRING_air% &7for &a$%nested_math_2:_{checkitem_amount_mat:{deluxemenus_meta_dmshop-item_STRING_}}*{deluxemenus_meta_dmshop-price_DOUBLE_0.00}%'
     - '[placeholder] %checkitem_remove_mat:{deluxemenus_meta_dmshop-item_STRING_}%'
     - '[close]'
